@@ -1,11 +1,31 @@
-Notes App using MERN stack. Here are the functionalities implemented in this project:
+# Notes App (MERN)
 
-1. User Authentication: login and signup functionality.
+A full-stack **Notes Application** built using the **MERN stack** (MongoDB, Express, React, Node.js).  
+This project enables users to sign up, log in, and manage their personal notes: create, edit, pin, and search notes.
 
-2. Note Creation: Easily add new notes to your collection.
+## 🚀 Features
 
-3. Note Editing: update the existing notes.
+- **User Authentication**  
+  - Sign up with email and password  
+  - Login / logout functionality
+    
+- **Note Creation**  
+  - Create new notes with title and content
+    
+- **Note Editing**  
+  - Update existing notes anytime
+    
+- **Note Pinning**  
+  - Pin important notes to the top of the list for easy access
+     
+- **Note Searching**  
+  - Search notes by title or content  
 
-4. Note Pinning: Prioritize important notes by pinning them to the top.
+## 📦 Tech Stack
 
-5. Note Searching: Search through the notes
+- **Frontend**: React  
+- **Backend**: Node.js, Express  
+- **Database**: MongoDB  
+- **Authentication**: JSON Web Tokens (JWT) 
+- **Styling**: Tailwind CSS 
+- **API Calls**: Axios 
