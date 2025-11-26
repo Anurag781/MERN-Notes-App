@@ -28,4 +28,6 @@ This project enables users to sign up, log in, and manage their personal notes: 
 - **Database**: MongoDB  
 - **Authentication**: JSON Web Tokens (JWT) 
 - **Styling**: Tailwind CSS 
-- **API Calls**: Axios 
+- **API Calls**: Axios
+
+  ![Notes App MERN](https://github.com/user-attachments/assets/4376e537-b58a-4738-9b90-15c8d46b53ce)
